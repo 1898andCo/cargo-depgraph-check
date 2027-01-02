@@ -169,4 +169,4 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 1
-      - uses: crate-ci/typos@cf5f1c29a8ac336af8568821ec41919923b05a83 # v1.45.1
+      - uses: crate-ci/typos@d54990fd889907c6ba191fbe393a529b46d8fd92 # v1.54.1
